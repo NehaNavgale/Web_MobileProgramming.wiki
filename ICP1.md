@@ -2,7 +2,6 @@ ICP Objective:
 The purpose of this ICP is to :
 
 Develop a html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
-Add the notifications icon and profile image along with recently opened tabs in the google web page template provided.
 Create a git repository.
 Installing webStrom IDE.
 
