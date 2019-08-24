@@ -25,9 +25,7 @@ Modify a google page template according to the specification provided.
 * Create an account in github.com.
 * In repositories tab click new button.
 * Enter repository name and click on create repository.
-
-![](![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/newRepo.png))
-
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/newRepo.png)
 * Clone the repository in local.
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/cloneToDesktop.png)
 
