@@ -1,11 +1,12 @@
 # In Class Programming 1
 
 **Name:** Neha Navgale
+
 **Class ID:** 25
 
 **Objective:**
 The purpose of this ICP is to:
-* Develop a html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
+* Develop an html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
 * Create a git repository.
 * Installing webStrom IDE.
 
