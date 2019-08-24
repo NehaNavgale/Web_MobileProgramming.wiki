@@ -36,7 +36,7 @@ Modify a google page template according to the specification provided.
 **HTML page creation for documentation page**
 * Open the cloned repository in webstorm.
 * Create a directory with name ICP1 with sub directories Source and documentation.
-* Inside documentation directory create index.html page.
-* Inside source directory add screenshot images of the git repository creation.
+* Inside Souce directory create index.html page.
+* Inside Documentation directory add screenshot images of the git repository creation.
 
 Code of index.html
