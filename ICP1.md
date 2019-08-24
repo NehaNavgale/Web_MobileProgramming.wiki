@@ -4,23 +4,25 @@
 
 **Class ID:** 25
 
-**Objective:**
+***
+
+### **Objective:**
 The purpose of this ICP is to:
 * Develop an html page that displays documentation for the git repository creation for Web/Mobile Programming Course.
 * Create a git repository.
 * Installing webStrom IDE.
 
-**Languages Used:**
+### **Languages Used:**
 HTML, CSS
 
-**Tool Used:**
+### **Tool Used:**
 WebStorm, GitHub
 
-**Introduction:**
+### **Introduction:**
 The HTML page will display the step by step documentation for the git repository creation for Web/Mobile Programming Course, including the screenshots, on click of the images the image should open it's location in git repository and a relevant youtube video with play and pause option is linked in the page.
 Modify a google page template according to the specification provided.
 
-**Design/Implementation:**
+### **Design/Implementation:**
 * Create a git repository
 * Create an account in github.com.
 * In repositories tab click new button.
@@ -29,11 +31,11 @@ Modify a google page template according to the specification provided.
 * Clone the repository in local.
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/cloneToDesktop.png)
 
-**Webstorm installation**
+### **Webstorm installation**
 * Download webstorm IDE setup file from jetbrains.com.
 * Install the setup file as per the instructions provided.
 
-**HTML page creation for documentation page**
+### **HTML page creation for documentation page**
 * Open the cloned repository in webstorm.
 * Create a directory with name ICP1 with sub directories Source and documentation.
 * Inside Souce directory create index.html page.
