@@ -30,6 +30,17 @@ Modify a google page template according to the specification provided.
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/newRepo.png)
 * Clone the repository in local.
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/cloneToDesktop.png)
+* Create Source and Documentation folder on local
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/localRepo.png)
+* Add index.html file in source folder and add all the screenshots in documentation folder. Commit the changes to remote repo
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/commitingToRemote.png)
+* Fork existing repository.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/Fork_repo.png)
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/forked_repo.png)
+* Create a new branch in repository
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/createBranch.png)
+* Create an Issue
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/createIssue.png)
 
 ### **Webstorm installation**
 * Download webstorm IDE setup file from jetbrains.com.
