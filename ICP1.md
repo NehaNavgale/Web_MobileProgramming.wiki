@@ -41,4 +41,21 @@ Modify a google page template according to the specification provided.
 * Inside Souce directory create index.html page.
 * Inside Documentation directory add screenshot images of the git repository creation.
 
-Code of index.html
+**Code of index.html**
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/code1.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/code2.png)
+
+**CSS**
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/css1.png)
+
+**UI**
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/UI1.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/UI2.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/UI3.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/UI4.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Documentation/UI5.png)
