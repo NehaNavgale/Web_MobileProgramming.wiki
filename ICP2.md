@@ -16,6 +16,7 @@ WebStorm, GitHub
 The purpose of this ICP is to complete 3 task:
 
 **Task 1**
+
 Create an HTML document named "index.html" which contains following elements:
 * paragraphs
 * Headings
@@ -45,6 +46,7 @@ Create an HTML document named "index.html" which contains following elements:
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP2/Documentation/index_css.png)
 
 **Task 2**
+
 Add the notifications icon and image in the corner of the page and the recently opened tabs below the search bars of Google
 
 **UI**
@@ -60,6 +62,7 @@ Add the notifications icon and image in the corner of the page and the recently 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP2/Documentation/css_google.png)
 
 **Task 3**
+
 Create a 'cube shaped color grid' as shownin the Image IIusing HTML <div>, <span> elements and CSSelements. Each color grid should be 70 × 70. The cube should be center aligned.
 
 **UI**
