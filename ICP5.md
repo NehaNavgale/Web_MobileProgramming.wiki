@@ -21,15 +21,21 @@ Develop a basic to-do list application using Angular elements.
 
 **UI**
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/to_do_list.png)
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/to_do_list2.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/to_do_list3.png)
 
 **HTML Code**
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/todo_html1.png)
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/todo_html2.png)
 
-**JS Code**
+**TS Code**
 
-
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/todo_ts1.png)
 
 **Task 2**: **Calculator**
 
@@ -37,14 +43,16 @@ Develop a basic calculator application using Angular elements.
 
 **UI**
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/calc1.png)
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/calc2.png)
 
 **HTML Code**
 
-
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/calc_html1.png)
 
 **JS Code**
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/calc_ts1.png)
 
-
-![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP4/Documentation/Screenshots/git_js2.png)
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP5/Screenshots/calc_ts2.png)
