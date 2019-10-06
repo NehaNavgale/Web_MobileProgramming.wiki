@@ -45,20 +45,42 @@ _**Book Delete**_
 
 _**Books List**_
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_list_html.png)
+
 _**Book Create**_
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_create_html.png)
 
 _**Book Update**_
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_edit_html.png)
+
 _**Book Delete**_
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_detail_html.png)
 
 **TS Code**
 
 _**Books List**_
 
-_**Book Details**_
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_list_ts.png)
+
+_**Book Create**_
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_create_ts.png)
 
 _**Book Update**_
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_edit_ts.png)
+
 _**Book Delete**_
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/book_detail_ts.png)
+
+**Service**
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/service.png)
+
+**Route JS**
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/ICP7/LibraryMangementSystem/Screenshots/route_book.png)
