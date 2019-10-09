@@ -21,5 +21,8 @@ The main objective is to build a Multi-page responsive website for Student porta
 We created a Student portal web application which enables students to Sign in with the student details, which includes their name and contact information. The portal includes the courses which students can enroll in, books which link to UMKC bookstore, Calendar to check their schedule and a video which directs to several other related videos of their chosen topic.
 
 ## WORKFLOW:
+In student portal application student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
+
+
 
 ## Setup:
