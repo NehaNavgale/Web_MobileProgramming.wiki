@@ -1,4 +1,4 @@
-# Welcome to Web Lab 1 Report
+# Lab 1 Report
 
 ## Team Members:
 
@@ -23,6 +23,25 @@ We created a Student portal web application which enables students to Sign in wi
 ## WORKFLOW:
 In student portal application student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
 
-
-
 ## Setup:
+This application has different components:
+
+1. Register: This is the page using which student will be able to register to student portal application. Student will need to provide below given basic information (First Name, Last Name, Email Address, Student ID and Password) to register. Once registered student will be navigated to Login page.
+
+2. Login: Student will need to enter registered email address and password to logged in to the application. Once logged in successfully, student will be redirected to Dashboard page.
+
+3. Dashboard: This is the page where student can see the classes he added. Along with the class name it will also displays the timing of the class, room and instructor. Student can also track the events that he added. From the top header bar student can check the progress of his class added out of 10.
+
+4. Side Bar: This will be displayed on all pages and will allow user to navigate between pages. The page will also display student's friends.
+
+4. View Student Profile: Student can navigate to this page from the 'View student profile' link provided at the top right of page. The page will display student information such as personal info, emergency contact, temporary address and permanent address. Student can edit the information anytime and can save it.
+
+5. Discover Books: Student can look for books available by clicking on this link from side bar. This will navigate student to UMKC bookstore site.
+
+6. Courses: This page will allow student to add new courses in any term. Once added the course will be displayed under courses list and the same will be available on dashboard.
+
+7. Calendar: From this page student can add, view and save any events. The student will also have option to change the view of calendar by month, day or week.
+
+8. Video Lessons: This page will display the video lessons of technologies that will be taught in classes. Student can play the video or can play it by opening video in full screen.
+
+ 
