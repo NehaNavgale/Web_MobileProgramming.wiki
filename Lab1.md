@@ -32,6 +32,8 @@ This application has different components:
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/register_html.png)
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/register_ts.png)
+
 2. **Login**: Student will need to enter registered email address and password to logged in to the application. Once logged in successfully, student will be redirected to Dashboard page.
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/login.png)
@@ -66,6 +68,8 @@ This application has different components:
 
 5. **Discover Books**: Student can look for books available by clicking on this link from side bar. This will navigate student to UMKC bookstore site.
 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/book_store.png)
+
 6. **Courses**: This page will allow student to add new courses in any term. Once added the course will be displayed under courses list and the same will be available on dashboard.
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/courses.png)
@@ -89,4 +93,4 @@ This application has different components:
 
 ### MongoDB
 
-![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/mongoDB.png) 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/mongoDB1.png)
