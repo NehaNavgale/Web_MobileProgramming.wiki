@@ -18,15 +18,14 @@ The main objective is to build a Multi-page responsive website for Students and 
 
 ## APPROACH:
 
-To develop this application we have created new project using Angular 7 CLI and added different components for different features. We used Html, CSS and Bootstrap to provide responsive Front end and Typescript for the front end logics and validation. We are storing all the information related to students on MongoDB to store student's information and in order to perform CRUD operations on Mongo we are using Node.js.  
+To develop this application we have created new project using Angular 7 CLI and added different components for different features. We used Html, CSS and Bootstrap to provide responsive Front end and Typescript for the front end logics and validation. We are using MongoDB to store student's information and in order to perform CRUD operations on Mongo we are using Node.js.  
 
 ## WORKFLOW:
-In student portal application student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in, student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
+In student portal application, student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in, student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
 
-## Setup:
 This application has different components:
 
-1. **Register**: This is the page using which student will be able to register to student portal application. Student will need to provide below given basic information (First Name, Last Name, Email Address, Student ID and Password) to register. Once registered student will be navigated to Login page.
+1. **Register**: This is the page using which student will be able to register to student portal application. Student will need to provide basic information (First Name, Last Name, Email Address, Student ID and Password) to register. Once registered student will be navigated to Login page.
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/register.png)
 
@@ -86,18 +85,19 @@ This application has different components:
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/calendar_ts.png)
 
-8. **Video Lessons**: This page will display the video lessons of technologies that will be taught in classes. Student can play the video or can play it by opening video in full screen.
+8. **Video Lessons**: This page will display the video lessons of technologies that will be taught in classes. Student can play the video or can play it by opening video in full screen. Student can logout from the application by clicking logout button from top right header.
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/videoLessons.png)
 
-
 ## MongoDB Database
+
+We have created different collections as shown in figure to store information related to students.
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/mongoDB1.png)
 
 ## Evaluation and Discussion:
 
-
+We have used MEAN stack to develop the web application. We have added all the features which was required as a part of Lab assignment. We made application more dynamic by interacting it with Mongo and developed a user friendly application.
 
 ## Conclusion:
 
