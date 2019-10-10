@@ -18,31 +18,75 @@ The main objective is to build a Multi-page responsive website for Students and 
 
 ## APPROACH:
 
-To develop this application we have used Angular 7 CLI, Html, CSS and Bootstrap to provide responsive Front end, Typescript for the front end logics and validation, MongoDB to store student's information, 
-We created a Student portal web application which enables students to Sign in with the their details, which includes their name and contact information. The portal includes the courses which students can enroll in, books which link to UMKC bookstore, Calendar to check their schedule and a video which directs to several other related videos of their chosen topic.
+To develop this application we have created new project using Angular 7 CLI and added different components for different features. We used Html, CSS and Bootstrap to provide responsive Front end and Typescript for the front end logics and validation. We are storing all the information related to students on MongoDB to store student's information and in order to perform CRUD operations on Mongo we are using Node.js.  
 
 ## WORKFLOW:
-In student portal application student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
+In student portal application student will have to register using sign up page. If the student is already having account they can login using Sign in page. Once logged in, student will be redirected to Dashboard page, where they can see courses added and any events added. User is provided with a side bar to navigate between different pages and will have option to add courses, look for books, view lessons, view profile and add events to calendar.
 
 ## Setup:
 This application has different components:
 
-1. Register: This is the page using which student will be able to register to student portal application. Student will need to provide below given basic information (First Name, Last Name, Email Address, Student ID and Password) to register. Once registered student will be navigated to Login page.
+1. **Register**: This is the page using which student will be able to register to student portal application. Student will need to provide below given basic information (First Name, Last Name, Email Address, Student ID and Password) to register. Once registered student will be navigated to Login page.
 
-2. Login: Student will need to enter registered email address and password to logged in to the application. Once logged in successfully, student will be redirected to Dashboard page.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/register.png)
 
-3. Dashboard: This is the page where student can see the classes he added. Along with the class name it will also displays the timing of the class, room and instructor. Student can also track the events that he added. From the top header bar student can check the progress of his class added out of 10.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/register_html.png)
 
-4. Side Bar: This will be displayed on all pages and will allow user to navigate between pages. The page will also display student's friends.
+2. **Login**: Student will need to enter registered email address and password to logged in to the application. Once logged in successfully, student will be redirected to Dashboard page.
 
-4. View Student Profile: Student can navigate to this page from the 'View student profile' link provided at the top right of page. The page will display student information such as personal info, emergency contact, temporary address and permanent address. Student can edit the information anytime and can save it.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/login.png)
 
-5. Discover Books: Student can look for books available by clicking on this link from side bar. This will navigate student to UMKC bookstore site.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/login_html.png)
 
-6. Courses: This page will allow student to add new courses in any term. Once added the course will be displayed under courses list and the same will be available on dashboard.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/login_ts.png)
 
-7. Calendar: From this page student can add, view and save any events. The student will also have option to change the view of calendar by month, day or week.
+3. **Dashboard**: This is the page where student can see the classes he added. Along with the class name it will also displays the timing of the class, room and instructor. Student can also track the events that he added. From the top header bar student can check the progress of his class added out of 10.
 
-8. Video Lessons: This page will display the video lessons of technologies that will be taught in classes. Student can play the video or can play it by opening video in full screen.
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/dashboard.png)
 
- 
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/dashboard_html.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/dashboard_ts.png)
+
+4. **Side Bar**: This will be displayed on all pages and will allow user to navigate between pages. The page will also display student's friends.
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/sideBar.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/sidebar_html.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/sidebar_ts.png)
+
+4. **View Student Profile**: Student can navigate to this page from the 'View student profile' link provided at the top right of page. The page will display student information such as personal info, emergency contact, temporary address and permanent address. Student can edit the information anytime and can save it.
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/student_profile.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/student_profile_html.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/student_Profile_ts.png)
+
+5. **Discover Books**: Student can look for books available by clicking on this link from side bar. This will navigate student to UMKC bookstore site.
+
+6. **Courses**: This page will allow student to add new courses in any term. Once added the course will be displayed under courses list and the same will be available on dashboard.
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/courses.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/course_html.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/course_ts.png)
+
+7. **Calendar**: From this page student can add, view and save any events. The student will also have option to change the view of calendar by month, day or week.
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/calendar.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/calendar_html.png)
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/calendar_ts.png)
+
+8. **Video Lessons**: This page will display the video lessons of technologies that will be taught in classes. Student can play the video or can play it by opening video in full screen.
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/videoLessons.png)
+
+
+### MongoDB
+
+![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/mongoDB.png) 
