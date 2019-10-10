@@ -91,14 +91,18 @@ This application has different components:
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/videoLessons.png)
 
 
-### MongoDB
+## MongoDB Database
 
 ![](https://github.com/NehaNavgale/Web_MobileProgramming/blob/master/Lab1/StudentPortal/Screenshots/mongoDB1.png)
+
+## Evaluation and Discussion:
+
+
+
+## Conclusion:
+
+By developing this application we get a hands on experience on making responsive and dynamic web application using MEAN stack.
 
 ### Video Link: https://youtu.be/yt0D4fY7BXg  
 
 ### GitHub Link: https://github.com/NehaNavgale/Web_MobileProgramming/tree/master/Lab1
-
-### Conclusion:
-
-By developing this application we get a hands on experience on making responsive and dynamic web application using MEAN stack.
